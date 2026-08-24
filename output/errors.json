@@ -1,0 +1,8 @@
+[
+  {
+    "url": "https://books.toscrape.com/catalogue/deliberate-fake-book-for-testing_9999/index.html",
+    "raw_record": null,
+    "error_reason": "FetchError: 404 Not Found: https://books.toscrape.com/catalogue/deliberate-fake-book-for-testing_9999/index.html",
+    "timestamp": "2026-08-24T19:11:39.413106+00:00"
+  }
+]
